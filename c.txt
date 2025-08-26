@@ -1,1 +1,2 @@
 This is another file
+New content is added
